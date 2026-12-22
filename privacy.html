@@ -19,7 +19,7 @@ nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:15px}nav a{co
 <p><em>Last updated: December 22, 2026</em></p>
 <p>Cat Verdict ("the app", "we") is a comedy game where a very judgmental cat scores your answers in quick battles and a daily challenge. Cat Verdict is made by an independent developer (the seller shown on the App Store and Google Play page). This policy explains what we collect, why, and your choices. We only collect what the game needs.</p>
 <h2>1. Playing without an account</h2>
-<p>Practice battles work without an account. Their answers and scores stay on your phone and are never sent to us.</p>
+<p>Practice battles work without an account. Their answers and scores stay on your phone and are never sent to us. We only count that a practice battle was played, and whether it was won (see section 5).</p>
 <h2>2. What we store when you sign in</h2>
 <p>When you sign in (with Apple or an email code), we store on our servers:</p>
 <ul>
@@ -34,7 +34,12 @@ nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:15px}nav a{co
 <p>Your @username, avatar, frame, level, trophies, league, win streak, badges and basic stats, and your position on leaderboards. Your teammates also see your messages in the team chat and your requests for lives. In a battle, the other player sees your answers for that battle's rounds after they answer, and the cat's comments on them. We never show your email or birth year. Answers pass a word filter before other players see them.</p>
 <h2>4. The AI judge</h2>
 <p>Your written answers, and your messages in "Trick the Cat", are sent to Google's Gemini AI to score them and write the cat's comments. We send only the question and the answers, never your name, email, username or other personal details. We use Google's paid Gemini API: under Google's terms, Google does not use this content to train its models. Google keeps a log of these requests for up to 55 days, visible only to us, to help fix problems. Please don't write personal information in your answers.</p>
-<h2>5. Crash reports</h2>
+<h2>5. How the app is used, and crash reports</h2>
+<p>To find out what works and where players get stuck, the app counts what people do in it: for example that the app was opened, which screen was shown, that a battle was started, finished or left early, a daily score in steps of 20 points, or that something was bought or shared. It also sends your device model, system version and app version. This goes to PostHog, which stores it in the EU for us.</p>
+<ul>
+<li>If you are signed in, these counts carry your account number (a random code). If you are not, they carry only a random code; if you sign in later, that code is joined to your account number.</li>
+<li>They never include your answers, your messages to the cat, your username, your email or your birth year. Your IP address isn't stored with them, and we don't use them for ads.</li>
+</ul>
 <p>If the app crashes, it sends a technical crash report (device model, system version, app version and what went wrong) to Sentry in the EU, so we can fix it. Crash reports don't include your email, username or answers.</p>
 <h2>6. Ads</h2>
 <p>Cat Verdict is free because it shows ads from <strong>Google AdMob</strong>: a full-screen ad now and then between battles, and short videos you can choose to watch for an extra life or a few diamonds. Ads never appear during a round, and Cat's Club members don't see them. Guests playing practice battles don't see ads.</p>
@@ -50,6 +55,7 @@ nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:15px}nav a{co
 <ul>
 <li><strong>Supabase</strong> (database, sign-in, server functions). Servers in Tokyo, Japan.</li>
 <li><strong>Google</strong> (Gemini AI judging, and AdMob ads; see section 6).</li>
+<li><strong>PostHog</strong> (how the app is used, EU; see section 5).</li>
 <li><strong>Sentry</strong> (crash reports, EU).</li>
 <li><strong>RevenueCat</strong> (purchase and subscription status, only if you buy something).</li>
 <li><strong>Apple</strong> and <strong>Google</strong> (sign-in with Apple, app store payments).</li>
@@ -57,7 +63,7 @@ nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:15px}nav a{co
 </ul>
 <p>Some of them process data outside your country. We don't sell your data. Apart from the ads described in section 6, we don't use it for advertising or tracking across other apps.</p>
 <h2>8. How long we keep it</h2>
-<p>As long as your account exists. When you delete your account, we delete your profile, battles, answers, daily entries, friends, team membership and team messages, gold, diamonds and items, purchase records, blocks and the reports you made, right away. Copies may stay in backups for up to 30 days. Crash reports are deleted within 90 days.</p>
+<p>As long as your account exists. When you delete your account, we delete your profile, battles, answers, daily entries, friends, team membership and team messages, gold, diamonds and items, purchase records, blocks and the reports you made, right away. Copies may stay in backups for up to 30 days. Crash reports are deleted within 90 days. The counts from section 5 are kept for about a year. After you delete your account they can stay for that time, but the account number in them no longer leads to an account.</p>
 <h2>9. Your choices and rights</h2>
 <ul>
 <li><strong>Ads:</strong> say no to tracking on iPhone, use Privacy choices for ads (EU, UK, Switzerland), or reset your advertising ID in your phone's settings.</li>
